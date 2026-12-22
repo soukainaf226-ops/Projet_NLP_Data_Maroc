@@ -5,10 +5,7 @@ Jeu principal utilisé :
 Liste des établissements scolaires publics (noms, adresses, villes, régions…)
 Structure
 ```
-nlp-data-gov-ma/
-nlp-data-gov-ma/
-nlp-data-gov-ma/
-nlp-data-gov-ma/
+Projet_NLP_Data_Maroc
 ├── README.md
 ├── requirements.txt
 ├── data/                  # données téléchargées automatiquement
